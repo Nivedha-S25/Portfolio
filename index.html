@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivedha Senthilkumar – AI/ML Portfolio</title>
+  <meta name="description" content="Portfolio of Nivedha Senthilkumar – AI/ML undergraduate building intelligent systems that learn, adapt, and scale." />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ═══════════════════ NAVBAR ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="#" class="nav-logo">NIVEDHA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#skills" class="nav-link">Skills <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#education" class="nav-link">Education <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#certifications" class="nav-link">Certifications <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#achievements" class="nav-link">Recognition <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#experience" class="nav-link">Experience <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a href="#projects" class="nav-link">Projects <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="nav-right">
+      <button class="btn-contact" id="btnContact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+        <span class="btn-glow"></span>
+        Contact Me
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#skills" class="mobile-nav-link">Skills</a>
+    <a href="#education" class="mobile-nav-link">Education</a>
+    <a href="#certifications" class="mobile-nav-link">Certifications</a>
+    <a href="#achievements" class="mobile-nav-link">Achievements</a>
+    <a href="#experience" class="mobile-nav-link">Experience</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260217_030345_246c0224-10a4-422c-b324-070b7c0eceda.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Open to Opportunities</span>
+      </div>
+
+      <h1 class="hero-heading" id="heroHeading">
+        Building Intelligent Systems that Learn, Adapt, and Scale
+      </h1>
+
+      <p class="hero-subtitle" id="heroSubtitle">
+        Artificial Intelligence and Machine Learning undergraduate passionate about building real-world AI systems. Skilled in machine learning, deep learning, NLP, and scalable AI deployment with strong foundations in data structures, system design, and MLOps.
+      </p>
+
+      <a href="#about" class="btn-cta" id="btnCta">
+        <span class="btn-glow"></span>
+        View Portfolio
+      </a>
+    </div>
+
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <span class="section-tag">01 — About</span>
+      <h2 class="section-title">Nivedha Senthilkumar</h2>
+      <p class="section-degree">B.Tech – Artificial Intelligence and Machine Learning</p>
+      <p class="section-body">
+        I am an AI/ML student focused on developing intelligent systems that solve real-world problems. My expertise spans machine learning, deep learning, NLP, and full-stack AI deployment. I enjoy working on scalable AI solutions, LLM-based applications, and research-driven systems.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SKILLS ═══════════════════ -->
+  <section class="section section--dark" id="skills">
+    <div class="section-inner">
+      <span class="section-tag">02 — Technical Skills</span>
+      <h2 class="section-title">My Tech Stack</h2>
+
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Languages -->
+        <div class="skill-card" id="skillLang">
+          <div class="skill-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-card-title">Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <!-- AI/ML -->
+        <div class="skill-card" id="skillAI">
+          <div class="skill-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3 class="skill-card-title">AI / ML</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Deep Learning</span>
+            <span class="skill-tag">NLP</span>
+            <span class="skill-tag">Computer Vision</span>
+            <span class="skill-tag">LLMs</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">Model Evaluation</span>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="skill-card" id="skillFramework">
+          <div class="skill-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="skill-card-title">Frameworks & Libraries</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">Scikit-learn</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
+            <span class="skill-tag">Streamlit</span>
+            <span class="skill-tag">Vercel</span>
+          </div>
+        </div>
+
+        <!-- MLOps -->
+        <div class="skill-card" id="skillMLOps">
+          <div class="skill-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="skill-card-title">MLOps & Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">GitHub</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- Core Concepts -->
+        <div class="skill-card" id="skillCore">
+          <div class="skill-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <h3 class="skill-card-title">Core Concepts</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">DSA</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">Design Patterns</span>
+            <span class="skill-tag">Agile</span>
+            <span class="skill-tag">Concurrent Programming</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EDUCATION ═══════════════════ -->
+  <section class="section" id="education">
+    <div class="section-inner">
+      <span class="section-tag">03 — Education</span>
+      <h2 class="section-title">Academic Background</h2>
+
+      <div class="edu-card" id="eduCard">
+        <div class="edu-card-left">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg>
+          </div>
+        </div>
+        <div class="edu-card-right">
+          <h3 class="edu-degree">B.Tech – Artificial Intelligence and Machine Learning</h3>
+          <p class="edu-school">St. Joseph's College of Engineering, Chennai</p>
+          <div class="edu-meta">
+            <span class="edu-meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              2023 – 2027
+            </span>
+            <span class="edu-meta-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              CGPA: 8.34 / 10.0
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CERTIFICATIONS ═══════════════════ -->
+  <section class="section section--dark" id="certifications">
+    <div class="section-inner">
+      <span class="section-tag">04 — Certifications</span>
+      <h2 class="section-title">Professional Credentials</h2>
+
+      <div class="cert-grid" id="certGrid">
+        <div class="cert-card" id="certOracle">
+          <div class="cert-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15l-3-3h6l-3 3z"/><circle cx="12" cy="12" r="10"/><path d="M12 2v4M12 18v4"/></svg>
+          </div>
+          <h3 class="cert-title">Oracle OCI – AI Foundation Associate</h3>
+          <span class="cert-issuer">Oracle</span>
+        </div>
+
+        <div class="cert-card" id="certLLM">
+          <div class="cert-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          </div>
+          <h3 class="cert-title">LLM</h3>
+          <span class="cert-issuer">NPTEL</span>
+        </div>
+
+        <div class="cert-card" id="certDBMS">
+          <div class="cert-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3 class="cert-title">DBMS</h3>
+          <span class="cert-issuer">NPTEL</span>
+        </div>
+
+        <div class="cert-card" id="certGenAI">
+          <div class="cert-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3 class="cert-title">Generative AI</h3>
+          <span class="cert-issuer">Meta & IBM</span>
+        </div>
+
+        <div class="cert-card" id="certInfosys">
+          <div class="cert-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="cert-title">AI & Data Science Certifications</h3>
+          <span class="cert-issuer">Infosys Springboard</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->
+  <section class="section" id="achievements">
+    <div class="section-inner">
+      <span class="section-tag">05 — Achievements</span>
+      <h2 class="section-title">Recognitions & Milestones</h2>
+
+      <div class="achievements-list" id="achievementsList">
+        <div class="achievement-item" id="achvHackathon">
+          <div class="achievement-number">01</div>
+          <div class="achievement-content">
+            <h3 class="achievement-title">Finalist – IITM Shaastra X Pathway Hackathon</h3>
+            <p class="achievement-desc">Competed among top teams at one of India's premier technical festivals.</p>
+          </div>
+          <div class="achievement-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+
+        <div class="achievement-item" id="achvGSSoC">
+          <div class="achievement-number">02</div>
+          <div class="achievement-content">
+            <h3 class="achievement-title">GSSoC 2026 Open Source Contributor</h3>
+            <p class="achievement-desc">Active contributor in one of India's largest open source programs.</p>
+          </div>
+          <div class="achievement-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+
+        <div class="achievement-item" id="achvNvidia">
+          <div class="achievement-number">03</div>
+          <div class="achievement-content">
+            <h3 class="achievement-title">NVIDIA 6G Developer Program Member</h3>
+            <p class="achievement-desc">Selected for NVIDIA's exclusive developer program exploring next-gen connectivity.</p>
+          </div>
+          <div class="achievement-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
+  <section class="section section--dark" id="experience">
+    <div class="section-inner">
+      <span class="section-tag">06 — Experience</span>
+      <h2 class="section-title">Experience</h2>
+
+      <div class="exp-card" id="expCard">
+        <div class="exp-card-header">
+          <div class="exp-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M12 12h.01"/></svg>
+          </div>
+          <div class="exp-header-text">
+            <h3 class="exp-role">AI / ML Internship</h3>
+            <p class="exp-company">Infosys Springboard</p>
+          </div>
+          <span class="exp-duration">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Aug 2025 – Oct 2025
+          </span>
+        </div>
+
+        <div class="exp-stack">
+          <span class="exp-stack-tag">Python</span>
+          <span class="exp-stack-tag">Streamlit</span>
+          <span class="exp-stack-tag">Scikit-learn</span>
+          <span class="exp-stack-tag">Pandas</span>
+          <span class="exp-stack-tag">NumPy</span>
+          <span class="exp-stack-tag">GitHub</span>
+        </div>
+
+        <ul class="exp-bullets">
+          <li class="exp-bullet">Engineered Reality AI, an end-to-end real estate valuation ML pipeline</li>
+          <li class="exp-bullet">Built a production-ready dashboard for real-time inference</li>
+          <li class="exp-bullet">Worked in a 25-member Agile team across 3 sprints</li>
+          <li class="exp-bullet">Maintained documentation, testing, and Git-based version control</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJECTS ═══════════════════ -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <span class="section-tag">07 — Projects</span>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="projects-grid" id="projectsGrid">
+        <div class="project-card" id="projResearch">
+          <div class="project-card-inner">
+            <div class="project-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+            </div>
+            <h3 class="project-title">AI Research Assistant Agent</h3>
+          </div>
+        </div>
+
+        <div class="project-card" id="projCampus">
+          <div class="project-card-inner">
+            <div class="project-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 class="project-title">Campus Management Platform</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section class="section section--dark" id="contact">
+    <div class="section-inner section-inner--contact">
+      <span class="section-tag">08 — Contact</span>
+      <h2 class="section-title">Contact Me</h2>
+      <p class="contact-subtitle">Let's build something remarkable together.</p>
+
+      <div class="contact-list" id="contactList">
+        <a href="mailto:sayhellotonivedha@gmail.com" class="contact-row" id="contactEmail">
+          <div class="contact-row-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+          </div>
+          <span class="contact-row-text">sayhellotonivedha@gmail.com</span>
+        </a>
+
+        <div class="contact-row" id="contactPhone">
+          <div class="contact-row-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <span class="contact-row-text">+91 90807 39516</span>
+        </div>
+
+        <a href="https://www.linkedin.com/in/nivedha-senthilkumar-4a4663336/" target="_blank" rel="noopener noreferrer" class="contact-row" id="contactLinkedIn">
+          <div class="contact-row-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <span class="contact-row-text">LinkedIn Profile</span>
+          <svg class="contact-row-external" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+
+        <a href="https://github.com/Nivedha-S25" target="_blank" rel="noopener noreferrer" class="contact-row" id="contactGitHub">
+          <div class="contact-row-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <span class="contact-row-text">GitHub Profile</span>
+          <svg class="contact-row-external" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <p class="footer-text">© 2026 Nivedha Senthilkumar. Crafted with passion.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
