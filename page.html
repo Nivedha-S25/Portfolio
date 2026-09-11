@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nivedha Senthilkumar - Portfolio</title>
+  <meta name="description" content="Nivedha Senthilkumar portfolio section" />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="section-page">
+  <video class="section-page-video" autoplay muted loop playsinline aria-hidden="true">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3GJaYKPxdnQG0Q9O26lu6DPmcHu/hf_20260805_192612_e00017a8-56b0-4957-935b-9ffd87663994.mp4" type="video/mp4" />
+  </video>
+  <div class="section-page-video-overlay" aria-hidden="true"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo">NIVEDHA</a>
+      <div class="nav-links" id="navLinks">
+        <a href="page.html?section=about" class="nav-link">About</a>
+        <a href="page.html?section=skills" class="nav-link">Skills</a>
+        <a href="page.html?section=education" class="nav-link">Education</a>
+        <a href="page.html?section=certifications" class="nav-link">Certifications</a>
+        <a href="page.html?section=achievements" class="nav-link">Recognition</a>
+        <a href="page.html?section=experience" class="nav-link">Experience</a>
+        <a href="page.html?section=projects" class="nav-link">Projects</a>
+      </div>
+    </div>
+    <div class="nav-right">
+      <a class="btn-contact" href="page.html?section=contact">Contact Me</a>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="page.html?section=about" class="mobile-nav-link">About</a>
+    <a href="page.html?section=skills" class="mobile-nav-link">Skills</a>
+    <a href="page.html?section=education" class="mobile-nav-link">Education</a>
+    <a href="page.html?section=certifications" class="mobile-nav-link">Certifications</a>
+    <a href="page.html?section=achievements" class="mobile-nav-link">Achievements</a>
+    <a href="page.html?section=experience" class="mobile-nav-link">Experience</a>
+    <a href="page.html?section=projects" class="mobile-nav-link">Projects</a>
+    <a href="page.html?section=contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <main id="pageContent" class="page-content">
+    <div class="page-loading">Loading section...</div>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <p class="footer-text">© 2026 Nivedha Senthilkumar. Crafted with passion.</p>
+    </div>
+  </footer>
+
+  <script>
+    const sectionName = new URLSearchParams(window.location.search).get('section') || 'about';
+    fetch('index.html')
+      .then(response => response.text())
+      .then(html => {
+        const source = new DOMParser().parseFromString(html, 'text/html');
+        const section = source.getElementById(sectionName);
+        const pageContent = document.getElementById('pageContent');
+        if (!section || !pageContent) {
+          window.location.href = 'index.html';
+          return;
+        }
+        pageContent.replaceChildren(section.cloneNode(true));
+        document.title = `${section.querySelector('.section-title')?.textContent || 'Portfolio'} - Nivedha Senthilkumar`;
+        document.dispatchEvent(new CustomEvent('portfolio-page-ready'));
+      })
+      .catch(() => {
+        document.getElementById('pageContent').innerHTML = '<p class="page-loading">Unable to load this section. Please open the site through a local server.</p>';
+      });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
