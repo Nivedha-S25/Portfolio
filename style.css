@@ -45,7 +45,7 @@ body {
 
 .section-page {
   min-height: 100vh;
-  background: #050505;
+  background: #050505 url("images/background.jpeg") center / cover no-repeat fixed;
 }
 
 .section-page-video,
@@ -60,6 +60,7 @@ body {
 .section-page-video {
   z-index: 0;
   object-fit: cover;
+  background: #050505 url("images/background.jpeg") center / cover no-repeat;
 }
 
 .section-page-video-overlay {
@@ -325,6 +326,7 @@ img, video {
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  background: #050505 url("images/background.jpeg") center / cover no-repeat;
 }
 
 .hero-video {
